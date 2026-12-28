@@ -3,7 +3,7 @@
   "name": "weekly-reset",
   "displayName": "全员周额度重置",
   "publisher": "community",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "将所有 Client Key 的周额度起点统一到同一时刻，保留历史。",
   "license": "MIT",
   "author": "CPR community contributors",

@@ -1,6 +1,6 @@
 # CPR · 全员周额度重置
 
-[插件合集](https://github.com/Bodada798/cpr-plugins) · `community.weekly-reset` · v1.0.2 · [MIT](LICENSE)
+[插件合集](https://github.com/Bodada798/cpr-plugins) · `community.weekly-reset` · v1.0.3 · [MIT](LICENSE)
 
 [直接安装](#直接安装) · [源码构建](#从源码安装)
 
@@ -26,7 +26,7 @@
 
 ## 直接安装
 
-[**下载 Linux 安装包**](https://github.com/Bodada798/cpr-weekly-reset/releases/latest) · [构建记录](https://github.com/Bodada798/cpr-weekly-reset/actions/workflows/release.yml)
+本分支请使用[从源码安装](#从源码安装)生成的安装包。上游预编译包不包含本分支的修改。
 
 适用基线：CPR v3.70.0 / RPC v9，Linux GNU。在 CPR 所在机器运行 `uname -m` 查看架构：Intel / AMD 64 位选 `x86_64`，ARM64 选 `aarch64`。
 
@@ -37,7 +37,7 @@
 以下命令适用于与目标宿主同架构的 Linux 构建机。使用 Rust 1.99.1+、Git 和 [CPR v3.70.0 的 cpr-plugin CLI](https://github.com/zyycn/codex-proxy-rs/tree/v3.70.0/backend/apps/plugin-cli)。SDK 锁定到该版本，使用 RPC v9。管理页已在 `web/` 中，无需 Node.js。
 
 ```sh
-git clone https://github.com/Bodada798/cpr-weekly-reset.git
+git clone https://github.com/wantseeyou/cpr-weekly-reset.git
 cd cpr-weekly-reset
 cargo test --manifest-path backend/Cargo.toml --locked
 cargo build --manifest-path backend/Cargo.toml --release --locked
